@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Kunjungan</title>
+</head>
+<body>
+
+<h2>Form Kunjungan Pasien</h2>
+
+<form id="visitForm">
+
+  <!-- DROPDOWN PASIEN -->
+  <label>Pasien</label><br>
+  <select id="patientSelect" required>
+    <option value="">-- Pilih Pasien --</option>
+  </select>
+  <br><br>
+
+  <!-- TANGGAL KUNJUNGAN -->
+  <label>Tanggal Kunjungan</label><br>
+  <input type="date" id="visit_date" required>
+  <br><br>
+
+  <!-- KELUHAN -->
+  <label>Keluhan</label><br>
+  <textarea id="complaint" required></textarea>
+  <br><br>
+
+  <!-- DOKTER -->
+  <label>Nama Dokter</label><br>
+  <input type="text" id="doctor_name" required>
+  <br><br>
+
+  <!-- PENJAMIN -->
+  <label>Penjamin</label><br>
+  <select id="guarantor">
+    <option value="Pribadi">Pribadi</option>
+    <option value="BPJS">BPJS</option>
+    <option value="Asuransi">Asuransi</option>
+  </select>
+  <br><br>
+
+  <button type="submit">Simpan Visit</button>
+
+</form>
+
+<script src="visit.js"></script>
+</body>
+</html>
